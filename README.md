@@ -1,26 +1,25 @@
 CAI = Cyber AI (or Cybersecurity AI Agent)
-
-It's an AI-powered penetration testing and security research assistant that uses multiple specialized agents to help with cybersecurity tasks.
+- It's an AI-powered penetration testing and security research assistant that uses multiple specialized agents to help with cybersecurity tasks.
 
 **What CAI Does:**
-Automated penetration testing
-Security research and reconnaissance
-Vulnerability discovery
-Exploit development assistance
-CTF (Capture The Flag) challenge solving
-Code security analysis
+- Automated penetration testing
+- Security research and reconnaissance
+- Vulnerability discovery
+- Exploit development assistance
+- CTF (Capture The Flag) challenge solving
+- Code security analysis
 
 **How It Works:**
-CAI uses multiple AI agents (like a team of specialists), each with different skills:
+- AI uses multiple AI agents (like a team of specialists), each with different skills:
 
 **Common Agents:**
-Reconnaissance Agent - Information gathering, port scanning, enumeration
-Exploitation Agent - Finding and exploiting vulnerabilities
-Web Security Agent - Web application testing (SQLi, XSS, etc.)
-Code Analysis Agent - Security code review
-Flag Discriminator - CTF flag detection and validation
-One Tool Agent - Executes specific security tools
-Post-Exploitation Agent - Privilege escalation, lateral movement
+- Reconnaissance Agent - Information gathering, port scanning, enumeration
+- Exploitation Agent - Finding and exploiting vulnerabilities
+- Web Security Agent - Web application testing (SQLi, XSS, etc.)
+- Code Analysis Agent - Security code review
+- Flag Discriminator - CTF flag detection and validation
+- One Tool Agent - Executes specific security tools
+- Post-Exploitation Agent - Privilege escalation, lateral movement
 
 -----
 # MCP
